@@ -5,6 +5,7 @@ COPY src ./src
 RUN mvn clean package && \
     mv target/shipping-1.0.jar shipping.jar
 
+##RUN
 FROM eclipse-temurin:17-jre-alpine
 WORKDIR /opt/server
 RUN addgroup -S roboshop && \ 
